@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0d0e">
+  <meta name="description" content="RIFT — команды для пентеста: разведка, веб, SQLi, reverse shell, передача файлов и локальный аудит. Параметры, копирование и примеры использования софта.">
+  <title>RIFT — команды для пентеста</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <aside class="sidebar" id="sidebar" aria-label="Разделы">
+    <a class="brand" href="#all"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M4 13V4h9M23 4h9v9M32 23v9h-9M13 32H4v-9"/><circle cx="18" cy="18" r="7"/><path d="M18 7v5m0 12v5M7 18h5m12 0h5"/></svg><span>RIFT<i>_</i></span></a>
+    <div class="workspace-label">КОМАНДЫ ДЛЯ ПЕНТЕСТА</div>
+    <p class="nav-label">ГЕНЕРАТОР</p>
+    <nav id="navigation"></nav>
+    <div class="sidebar-bottom"><span>◈</span><p>Параметры подставляются сразу<small>Остаётся скопировать команду</small></p></div>
+  </aside>
+  <div id="overlay" hidden></div>
+  <div class="app-shell">
+    <header class="topbar"><button class="icon-button menu-button" id="menu" aria-label="Открыть меню" aria-expanded="false">☰</button><div class="breadcrumb">RIFT <span>/</span><b id="crumb">Все команды</b></div><div class="top-actions"><span>pr4gmat</span><a class="avatar" href="https://github.com/pr4gmat/rift" target="_blank" rel="noreferrer" aria-label="Репозиторий проекта">P</a></div></header>
+    <main id="main" tabindex="-1"></main>
+    <footer><span><b>RIFT</b> / Команды под рукой</span><a href="https://github.com/pr4gmat/rift" target="_blank" rel="noreferrer">Исходники</a></footer>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
